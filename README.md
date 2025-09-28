@@ -39,6 +39,8 @@ A simple Android app that lets you pick a time for an alarm. When it fires, a fo
 - If you don’t hear sound, raise the alarm/notification volume on the device.
 
 ## Screenshot
-<img src="img.png" alt="img.png" width="300" />
-<img src="img_1.png" alt="img_1.png" width="300" />
-<img src="Screenshot_20250928_200012.png" alt="Screenshot_20250928_200012.png" width="300" />
+<div style="display: flex; gap: 10px;">
+  <img src="img.png" alt="img.png" width="300" />
+  <img src="img_1.png" alt="img_1.png" width="300" />
+  <img src="Screenshot_20250928_200012.png" alt="Screenshot_20250928_200012.png" width="300" />
+</div>
